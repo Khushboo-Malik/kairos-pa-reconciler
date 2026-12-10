@@ -1,5 +1,7 @@
 # Pre-Submission Evidence Conflict Checker
 
+> **Live Demo:** https://khushboo-malik.github.io/kairos-pa-reconciler/
+
 > **Unofficial concept by Khushboo Malik for Kairos Health.** Built with synthetic sample data only (no real PHI or live payer credentials).
 
 > I was reading Kairos Health's HealthOpsBench paper and noticed how conflicting details across charts, insurance cards, and notes often trip up prior auth runs. So I built a quick prototype of a pre-submission evidence conflict checker that flags mismatches and reconciles them before submission. It runs on synthetic sample data. Would love to hear what you think!
